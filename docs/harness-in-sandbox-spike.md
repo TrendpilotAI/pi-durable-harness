@@ -1,3 +1,13 @@
+> [!NOTE]
+> **Historical Spike / Errata (`2026-09-04`)**
+>
+> This repository preserves this historical `2026-09-04` spike report for provenance. Later changes supersede these spike details:
+>
+> - Later changes removed `strace` from `sandbox/Dockerfile`.
+> - `sandbox/Dockerfile` already implements `hyp-90f.6` pruning of `/opt/harness/node_modules`.
+> - The `sandbox/tests/` suite now collects **120** test cases, including `test_serve.py` for dual-stack `sandbox/app/serve.py`.
+> - References to `docs/DEPLOY.md`, `docs/harness-audit.md §5`, and `docs/reviews/harness-in-sandbox-spike.md` point to dead upstream links from `hypebase-platform`.
+
 # Spike: pi inside the sandbox via a unix-socket LLM proxy (hyp-90f.2)
 
 Date: 2026-09-04. Branch `spike/sandbox-harness-pi` (on `origin/main`
@@ -256,7 +266,7 @@ and covered by a raw-header uniqueness assertion.
    single environment named `production` that serves as the team's staging
    deploy. That was wrong, and the correction strengthens the case for a
    dedicated key rather than weakening it. `railway status --json` on the
-   project `Hypebase AI` (`0013046d-6ebc-41b6-8921-4b95612b73cd`) lists three
+   project `Hypebase AI` (`<railway-project-id>`) lists three
    environments: `production`, `staging` and `staging-legacy`. This week's
    validation work ran against `staging`; `production` is a separate,
    currently stale environment. The measurement runs recorded above were
